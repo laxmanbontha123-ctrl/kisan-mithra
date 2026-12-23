@@ -4,11 +4,13 @@
 
 Kisan-Mithra is a smart farming assistant project focused on crop disease detection, weather insights, market prices, and intelligent farming recommendations.
 
-**Live application:** [kisan-mithra.vercel.app](https://kisan-mithra.vercel.app/login)
+**Live application:** [Open Kisan-Mithra](https://kisan-mithra.vercel.app/login)
 
 ## Application preview
 
-![Kisan-Mithra login page preview](images/kisan-mithra-login.webp)
+![Kisan-Mithra login page preview](images/kisan-mithra-login.jpg)
+
+[Open screenshot in full size](images/kisan-mithra-login.jpg)
 
 The screenshot shows the public OTP login screen. Photo-based crop guidance and other farmer workspace features are available after login.
 
